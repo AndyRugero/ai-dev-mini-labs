@@ -1,0 +1,21 @@
+# Environment & Secrets (NEVER commit real API keys!)
+.env
+.env.local
+.env.*.local
+
+# Node / TypeScript
+node_modules/
+dist/
+coverage/
+
+# Python
+__pycache__/
+.venv/
+venv/
+*.pyc
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
