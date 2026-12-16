@@ -1,0 +1,11 @@
+{
+  "name": "ai-dev-mini-labs",
+  "version": "1.0.0",
+  "description": "Practical AI engineering modules: grounded prompts, RAG document chunking, and automated tests.",
+  "type": "module",
+  "scripts": {
+    "demo:chunker": "node --experimental-strip-types 02-rag-document-chunker/demo.ts"
+  },
+  "author": "Andy Rugero Ndayambaje",
+  "license": "MIT"
+}
