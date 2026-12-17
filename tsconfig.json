@@ -9,5 +9,5 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["02-rag-document-chunker/**/*.ts"]
+  "include": ["02-rag-document-chunker/**/*.ts", "03-unit-tests-and-ci/**/*.ts"]
 }

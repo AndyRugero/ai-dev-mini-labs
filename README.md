@@ -1,5 +1,7 @@
 # AI Dev Mini Labs
 
+[![CI - Tests & RAG Demo](https://github.com/AndyRugero/ai-dev-mini-labs/actions/workflows/ci.yml/badge.svg)](https://github.com/AndyRugero/ai-dev-mini-labs/actions/workflows/ci.yml)
+
 Practical, bite-sized AI engineering modules, grounded enterprise prompt templates, RAG pipelines, and automated tests built by **Andy Rugero Ndayambaje** (Vienna, Austria).
 
 ## Verified AI Credentials
@@ -13,7 +15,7 @@ Practical, bite-sized AI engineering modules, grounded enterprise prompt templat
 | :--- | :--- | :--- | :--- |
 | [`01-claude-101-prompts`](./01-claude-101-prompts) | Enterprise System Prompts & AI Fluency | Prompt Engineering, RAG Grounding, Guardrails | Done |
 | [`02-rag-document-chunker`](./02-rag-document-chunker) | Overlapping Document Chunker & Token Estimator | TypeScript, RAG Architecture, Token Budgeting | Done |
-| `03-unit-tests-and-ci` | Automated Tests & GitHub Actions CI Pipeline | Vitest, GitHub Actions CI/CD | Next |
+| [`03-unit-tests-and-ci`](./03-unit-tests-and-ci) | Automated Tests & GitHub Actions CI Pipeline | Node.js Test Runner, TypeScript, GitHub Actions CI/CD | Done |
 
 ## Related Live Projects
 - **[GimmeSummary](https://addons.mozilla.org/en-US/firefox/addon/gimmesummary-pdf-summarizer/)** — Live Firefox AI PDF Summarizer extension (TypeScript, live LLM APIs, 100–600+ page chunking pipeline, 24h token budget tracking)
