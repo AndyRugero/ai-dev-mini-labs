@@ -4,6 +4,7 @@
   "description": "Practical AI engineering modules: grounded prompts, RAG document chunking, and automated tests.",
   "type": "module",
   "scripts": {
+    "test": "node --experimental-strip-types --test 03-unit-tests-and-ci/chunker.test.ts",
     "demo:chunker": "node --experimental-strip-types 02-rag-document-chunker/demo.ts"
   },
   "author": "Andy Rugero Ndayambaje",
